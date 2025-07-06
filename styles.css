@@ -4,6 +4,20 @@
     padding: 0;
     box-sizing: border-box;
 }
+/* ...existing code... */
+
+#digital-clock {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: #BB86FC;
+    background: #232323;
+    padding: 10px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(98,0,234,0.08);
+    font-family: 'Courier New', Courier, monospace;
+}
+/* ...existing code... */
 
 body {
     font-family: Arial, sans-serif;
