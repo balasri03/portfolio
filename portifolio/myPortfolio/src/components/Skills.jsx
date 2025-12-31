@@ -32,7 +32,6 @@ export default function Skills() {
           <li>Tailwind CSS</li>
           <li>Pandas</li>
           <li>NumPy</li>
-          <li>Scikit-learn</li>
           <li>Matplotlib</li>
         </ul>
       </div>
@@ -45,11 +44,14 @@ export default function Skills() {
         </ul>
       </div>
       <div className="bg-white/30 backdrop-blur-lg border border-white/40  py-5 rounded-xl shadow-lg">
-        <h2 className="text-lg text-grey-900 font-bold">Web Technologies</h2>
+        <h2 className="text-lg text-grey-900 font-bold">Technologies</h2>
         <ul className="list-disc pl-5 text-gray-900">
-          <li>HTML</li>
-          <li>CSS</li>
+          <li>HTML & CSS</li>
+          <li>MERN Stack</li>
           <li>JavaScript</li>
+          <li>Machine Learning</li>
+          <li>NLP</li>
+          <li>Deep Learning</li>
         </ul>
       </div>
       <div className="bg-white/30 backdrop-blur-lg border border-white/40 col-span-3 py-5  rounded-xl shadow-lg">

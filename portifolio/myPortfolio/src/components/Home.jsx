@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import '../App.css'; // Ensure you have your styles imported
 import { Link } from 'react-router-dom'; // Import Link
 function TypingAnimation() {
-  const roles = ["Fullstack Web Developer", "Data Analyst","Python Web Develoer"];
+  const roles = ["Fullstack Web Developer", "Machine Learning Engineer","Python Web Develoer"];
   const [displayed, setDisplayed] = useState('');
   const [roleIndex, setRoleIndex] = useState(0);
   const [charIndex, setCharIndex] = useState(0);

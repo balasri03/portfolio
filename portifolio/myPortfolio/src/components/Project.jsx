@@ -1,6 +1,6 @@
 import React from 'react';
 import projectImage from '../assets/voxstudii.jpg'; // Make sure the image is saved in your /src/assets folder
-import projectImg2 from '../assets/passwordGenarator.png'
+import projectImg2 from '../assets/image.png'
 export default function Project() {
   return (
     <div>
@@ -55,17 +55,24 @@ export default function Project() {
       <div className="md:w-1/2">
         <img
           src={projectImg2}
-          alt="Password Generator Screenshot"
+          alt="Sheared Services"
           className="rounded-xl shadow-md w-full object-cover"
         />
       </div>
 
       {/* Description Section */}
       <div className="md:w-1/2">
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">Password Generator</h2>
-
+        <h2 className="text-2xl font-bold text-gray-900 mb-2">Shared Services</h2>
         <a
-          href="https://github.com/balasri03/passwordGenarator"
+          href="https://teamservicesproject-frontend.onrender.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-blue-600 underline mb-2 inline-block"
+        >
+          Live Link
+        </a>
+        <a
+          href="https://github.com/balasri03/ServicesProject"
           target="_blank"
           rel="noopener noreferrer"
           className="text-blue-600 underline mb-4 ml-3 inline-block"
@@ -73,12 +80,19 @@ export default function Project() {
           Source Code
         </a>
         <p className="whitespace-pre-line text-gray-800 leading-relaxed">
-          This is a simple password generator that creates secure passwords based on <b>user-defined criteria</b>.{"\n"}
-          Users can specify the length of the password and choose whether to include <b>uppercase letters, lowercase letters, numbers, and special characters</b>.{"\n"}
-          The generated password is displayed in a text box, and users can easily copy it to their clipboard.{"\n"}
-          The project is built using <b>React , Javascript , Taillwind CSS</b> making it lightweight and easy to use.{"\n"}
-          The project is hosted on GitHub, allowing users to view and contribute to the source code.{"\n"}
-          This password generator is a useful tool for anyone looking to create strong, unique passwords for their online accounts.{"\n"}</p>
+          Team Services Project is a platform that connects{" "}
+    <b>customers with service workers</b>.{"\n"}
+    Customers can request services by submitting a form.{"\n"}
+    Services include:{"\n"}
+    <b>
+      • Plumbing{"\n"}
+      • Painting{"\n"}
+      • Carpentry{"\n"}
+    </b>
+    The <b>admin assigns workers</b> to customer requests, and workers visit the
+    customer’s location to complete the job.{"\n"}
+    The platform is responsive and easy to use.
+          </p>
       </div>
     </div>
     </div>
